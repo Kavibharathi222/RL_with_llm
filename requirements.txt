@@ -1,0 +1,6 @@
+tensorflow
+gym
+stable-baselines3
+pandas
+scikit-learn
+
