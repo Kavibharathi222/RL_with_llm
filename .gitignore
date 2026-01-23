@@ -8,5 +8,6 @@ __pycache__/
 *.csv
 *.zip
 *.tar
-
-
+RL.py 
+checkRL.py
+.env
