@@ -1,7 +1,7 @@
 import requests
 import json
 
-GEMINI_API_KEY = "AIzaSyB6tpjsbDsdT4HLV5YhfOkOcqJwgFBcxlI"
+GEMINI_API_KEY = ""
 
 GEMINI_API_URL = (
     "https://generativelanguage.googleapis.com/v1beta/models/"
